@@ -11,7 +11,7 @@ My long-term goal is to establish a rigorous mathematical foundation for scienti
 
 ![Research Framework](/images/research_framework.png)
 
-
+<hr style="margin: 3em 0; border: 0; border-top: 2px solid #c3ccd0;">
 
 # Scientific Machine Learning
 
