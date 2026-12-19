@@ -16,7 +16,7 @@ author_profile: true
 }
 </style>
 
-# Overview
+## Overview
 
 My research interests lie in approximation theory, scientific machine learning, and mathematical data science. My research is driven by a fundamental question: **What can we learn and compute from limited information, and how can we do so accurately, efficiently, and reliably?** 
 My long-term goal is to establish a rigorous mathematical foundation for scientific machine learning, where computational methods come with provable accuracy, well-understood limitations, and computable certificates of reliability.
@@ -25,7 +25,7 @@ My long-term goal is to establish a rigorous mathematical foundation for scienti
 
 
 
-# Scientific Machine Learning
+## Scientific Machine Learning
 
 Scientific machine learning (SciML), which is a rapidly emerging field, combines data-driven methods with traditional scientific modeling to solve complex physical and engineering problems.
 It bridges the gap between traditional approaches that rely on explicit physical laws, and modern machine learning techniques that derive patterns from data. 
@@ -62,7 +62,7 @@ My research focuses on developing the theoretical foundations of operator learni
 
 
 
-# Optimal Recovery
+## Optimal Recovery
 
 Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. 
 
