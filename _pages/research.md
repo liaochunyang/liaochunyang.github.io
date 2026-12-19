@@ -35,7 +35,8 @@ Beyond the general setting described above, we may also consider several more sp
 We observed that the optimal recovery framework has a closed relation to Learning Theory (kernel method and Gaussian process regression), Numerical Analysis (Quadrature Rule), Inverse Problem, and Estimation Theory. It has been used to explain many practical problems, but the development of optimal recovery slowed down due to the lack of computational advantages.
 
 **The goal of my research is to make optimal recovery more computational-embracing.** Some recent papers with reproducible files can be found [here](https://github.com/liaochunyang/Optimal_Recovery). 
-![Worst-case error of regularized recovery](/images/optimal_recovery_paper.png)
+
+![Worst-case error of regularized recovery](/images/OR_parm.png)
 *With the right parameter, regularization attains the smallest worst-case error of any recovery method. See [Foucart and Liao, 2023](https://arxiv.org/abs/2111.02601).*
 
 
@@ -59,7 +60,7 @@ My current focus is **physics-informed random feature methods**. Random feature 
 - **Control over spectral bias.** The distribution of the random features determines which frequencies the model represents well, so it can be adapted to the PDE.
 - **Flexibility.** The method is mesh-free and applies to both forward and inverse problems.
 
-![Random features and a PINN on the wave equation](/images/physics_informed_paper.png)
+![Random features and a PINN on the wave equation](/images/PIRF.png)
 *Solving a wave equation with the same training points: random features capture the oscillations that a standard PINN misses. See [Chen, Liao, and Zhong, 2026](https://arxiv.org/abs/2609.16406).*
 
 
@@ -71,6 +72,6 @@ This ambitious framework provides a powerful approach for learning families of P
 
 My research focuses on developing the theoretical foundations of operator learning, understanding its approximation, generalization, and computational properties, and designing novel and efficient operator-learning methods that are reliable across different physical systems and problem settings. Ultimately, I aim to develop principled operator-learning approaches that combine mathematical theory with computational efficiency and enable applications to challenging problems in scientific computing.
 
-![Operator learning with Cauchy random features](/images/operator_learning_paper.png)
+![Operator learning with Cauchy random features](/images/Operator_Learning.png)
 *Cauchy random features predict solutions of the Navier–Stokes and Helmholtz equations for unseen inputs. See [Liao, Needell, and Schaeffer, 2025](https://arxiv.org/abs/2503.00300).*
 
