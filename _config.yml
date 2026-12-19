@@ -40,7 +40,7 @@ staticman:
   path                   : "_data/comments/{options.slug}"
   requiredFields         : ['name', 'email', 'message']
   transforms:
-    email                : "md5"
+    email                : cliao1@uark.edu
   generatedFields:
     date:
       type               : "date"
@@ -82,13 +82,13 @@ analytics:
 author:
   name             : "Chunyang Liao"
   avatar           : "bio-picture.JPG"
-  bio              : 
+  bio              : Assistant Professor
   location         : "Fayetteville, Arkansas"
-  employer         :
+  employer         : University of Arkansas
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=eAPnyCsAAAAJ&hl"
-  email            :
-  researchgate     : #"https://www.researchgate.net/profile/Chunyang-Liao"
+  email            : cliao1@uark.edu
+  researchgate     : 
   uri              :
   bitbucket        :
   codepen          :
