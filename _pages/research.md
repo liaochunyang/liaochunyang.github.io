@@ -18,14 +18,10 @@ I develop mathematical theories to characterize the fundamental limits of learni
 Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. The problem is considered under deterministic problem setting where we assume function inputs are fixed quantities (even unfavorable) and observational errors are bounded not random. To assess the performance, we adopt worst-case error perspective which is key to Optimal Recovery.
 
 $$
-\underbrace{F}_{Function Space } \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \underbrace{Z}_{Target Space}
+\underbrace{F}_{Function Space } \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \underbrace{Z}_{Target Space}, \qquad \inf_{\varphi} \sup_{f\in \mathcal{K}} \| Q(f) - \varphi(N(f)) \|_Z
 $$
 
-$$
-\inf_{\varphi} \sup_{f\in \mathcal{K}} \| Q(f) - \varphi(N(f)) \|_Z
-$$
-
-![Optimal Recovery](/images/OR.png){: width="70%" .align-center}
+![Optimal Recovery](/images/OR.png)
 
 Beyond the general setting described above, we may also consider several more specific settings in which either the information $N$ or the recovery method $\varphi$ is restricted to be linear. Some of these settings are closely related to classical approximation theory, as summarized in the table below.
 
