@@ -10,7 +10,7 @@ My long-term goal is to establish a rigorous mathematical foundation for scienti
 
 ![Research Framework](/images/research_framework.png)
 
-## Scientific Machine Learning
+# Scientific Machine Learning
 
 Scientific machine learning (SciML), which is a rapidly emerging field, combines data-driven methods with traditional scientific modeling to solve complex physical and engineering problems.
 It bridges the gap between traditional approaches that rely on explicit physical laws, and modern machine learning techniques that derive patterns from data. 
@@ -46,7 +46,8 @@ My research focuses on developing the theoretical foundations of operator learni
 *Cauchy random features predict solutions of the Navier–Stokes and Helmholtz equations for unseen inputs. See [Liao, Needell, and Schaeffer, 2025](https://arxiv.org/abs/2503.00300).*
 
 
-## Optimal Recovery
+
+# Optimal Recovery
 
 Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. 
 
