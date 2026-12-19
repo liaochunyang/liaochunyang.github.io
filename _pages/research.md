@@ -5,9 +5,8 @@ permalink: /research/
 author_profile: true
 ---
 
-My research interests lie in approximation theory, scientific machine learning, and mathematical data science. My research is driven by a fundamental question: What can we learn and compute from limited information, and how can we do so accurately, efficiently, and reliably?
-
-I develop mathematical theories to characterize the fundamental limits of learning and computation, and design scalable algorithms that exploit data, physical laws, and intrinsic mathematical structures. My long-term goal is to establish a rigorous mathematical foundation for scientific machine learning, where computational methods come with provable accuracy, well-understood limitations, and computable certificates of reliability.
+My research interests lie in approximation theory, scientific machine learning, and mathematical data science. My research is driven by a fundamental question: **What can we learn and compute from limited information, and how can we do so accurately, efficiently, and reliably?** 
+My long-term goal is to establish a rigorous mathematical foundation for scientific machine learning, where computational methods come with provable accuracy, well-understood limitations, and computable certificates of reliability.
 
 ![Research Framework](/images/research_framework.png)
 
@@ -33,11 +32,11 @@ Beyond the general setting described above, we may also consider several more sp
 | Arbitrary information | Kolmogorov width | Manifold width |
 
 
-
-
 We observed that the optimal recovery framework has a closed relation to Learning Theory (kernel method and Gaussian process regression), Numerical Analysis (Quadrature Rule), Inverse Problem, and Estimation Theory. It has been used to explain many practical problems, but the development of optimal recovery slowed down due to the lack of computational advantages.
 
 **The goal of my research is to make optimal recovery more computational-embracing.** Some recent papers with reproducible files can be found [here](https://github.com/liaochunyang/Optimal_Recovery). 
+![Worst-case error of regularized recovery](/images/optimal_recovery_paper.png)
+*With the right parameter, regularization attains the smallest worst-case error of any recovery method. See [Foucart and Liao, 2023](https://arxiv.org/abs/2111.02601).*
 
 
 ## Scientific Machine Learning
@@ -53,11 +52,25 @@ Physics-informed Machine Learning (PIML) is an approach that integrates physical
 
 One example is the use of physics-informed neural networks (PINNs) to solve partial differential equations (PDEs). Instead of relying solely on large amounts of labeled simulation data, a neural network can be trained while enforcing the underlying PDE, together with its initial and boundary conditions, as part of the learning objective. This provides a way to approximate solutions to complex physical systems directly from their governing equations.
 
-**My goals are developing theoretical foundation that explains its approximation, optimization, and generalization properties, designing efficient, reliable, and principled computational methods, and applying them to challenging real-world problems.**
+My current focus is **physics-informed random feature methods**. Random feature model can be viewed as a special class of shallow neural networks whose hidden-layer parameters are randomly sampled and then fixed and only the output coefficients are trained. This offers several advantages:
+
+- **Simpler training.** The model is linear in its unknown coefficients, so linear PDEs lead to a linear least-squares problem, and nonlinear PDEs to a nonlinear least-squares problem that can be solved by Newton-type methods.
+- **Rigorous analysis.** The connection to kernel methods makes it possible to prove error bounds for the computed solutions.
+- **Control over spectral bias.** The distribution of the random features determines which frequencies the model represents well, so it can be adapted to the PDE.
+- **Flexibility.** The method is mesh-free and applies to both forward and inverse problems.
+
+![Random features and a PINN on the wave equation](/images/physics_informed_paper.png)
+*Solving a wave equation with the same training points: random features capture the oscillations that a standard PINN misses. See [Chen, Liao, and Zhong, 2026](https://arxiv.org/abs/2609.16406).*
+
 
 ### Operator Learning
+
 Operator learning focuses on learning mappings between infinite-dimensional function spaces, rather than conventional mappings between finite-dimensional inputs and outputs. A representative example is learning the solution operator of a partial differential equation (PDE), which maps input functions such as initial conditions, boundary conditions, or source terms to the corresponding PDE solutions.
 
 This ambitious framework provides a powerful approach for learning families of PDE solutions and can enable efficient surrogate models for repeated simulations across varying initial conditions, parameters, and physical settings.
 
 My research focuses on developing the theoretical foundations of operator learning, understanding its approximation, generalization, and computational properties, and designing novel and efficient operator-learning methods that are reliable across different physical systems and problem settings. Ultimately, I aim to develop principled operator-learning approaches that combine mathematical theory with computational efficiency and enable applications to challenging problems in scientific computing.
+
+![Operator learning with Cauchy random features](/images/operator_learning_paper.png)
+*Cauchy random features predict solutions of the Navier–Stokes and Helmholtz equations for unseen inputs. See [Liao, Needell, and Schaeffer, 2025](https://arxiv.org/abs/2503.00300).*
+
