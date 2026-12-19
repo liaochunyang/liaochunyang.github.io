@@ -10,36 +10,6 @@ My long-term goal is to establish a rigorous mathematical foundation for scienti
 
 ![Research Framework](/images/research_framework.png)
 
-
-
-## Optimal Recovery
-
-Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. 
-
-$$
-\underbrace{F}_{Function Space } \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \underbrace{Z}_{Target Space}, \qquad\qquad \mathrm{wce}(\phi) := \inf_{\varphi} \sup_{f\in \mathcal{K}} \| Q(f) - \varphi(N(f)) \|_Z.
-$$
-
-The problem is considered under deterministic problem setting where we assume function inputs are fixed quantities (even unfavorable) and observational errors are bounded not random. To assess the performance, we adopt worst-case error perspective which is key to Optimal Recovery.
-
-![Optimal Recovery](/images/OR.png)
-
-Beyond the general setting described above, we may also consider several more specific settings in which either the information $N$ or the recovery method $\varphi$ is restricted to be linear. Some of these settings are closely related to classical approximation theory, as summarized in the table below.
-
-| | Linear recovery | Arbitrary recovery |
-|---|---|---|
-| Linear information <br>(point evaluation) | Approximation number/ Linear width  | Gelfand width <br>(Sampling number) |
-| Arbitrary information | Kolmogorov width | Manifold width |
-
-
-We observed that the optimal recovery framework has a closed relation to Learning Theory (kernel method and Gaussian process regression), Numerical Analysis (Quadrature Rule), Inverse Problem, and Estimation Theory. It has been used to explain many practical problems, but the development of optimal recovery slowed down due to the lack of computational advantages.
-
-**The goal of my research is to make optimal recovery more computational-embracing.** Some recent papers with reproducible files can be found [here](https://github.com/liaochunyang/Optimal_Recovery). 
-
-![Worst-case error of regularized recovery](/images/OR_parm.png)
-*With the right parameter, regularization attains the smallest worst-case error of any recovery method. See [Foucart and Liao, 2023](https://arxiv.org/abs/2111.02601).*
-
-
 ## Scientific Machine Learning
 
 Scientific machine learning (SciML), which is a rapidly emerging field, combines data-driven methods with traditional scientific modeling to solve complex physical and engineering problems.
@@ -74,4 +44,34 @@ My research focuses on developing the theoretical foundations of operator learni
 
 ![Operator learning with Cauchy random features](/images/Operator_Learning.png)
 *Cauchy random features predict solutions of the Navier–Stokes and Helmholtz equations for unseen inputs. See [Liao, Needell, and Schaeffer, 2025](https://arxiv.org/abs/2503.00300).*
+
+
+## Optimal Recovery
+
+Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. 
+
+$$
+\underbrace{F}_{Function Space } \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \underbrace{Z}_{Target Space}, \qquad\qquad \mathrm{wce}(\phi) := \inf_{\varphi} \sup_{f\in \mathcal{K}} \| Q(f) - \varphi(N(f)) \|_Z.
+$$
+
+The problem is considered under deterministic problem setting where we assume function inputs are fixed quantities (even unfavorable) and observational errors are bounded not random. To assess the performance, we adopt worst-case error perspective which is key to Optimal Recovery.
+
+![Optimal Recovery](/images/OR.png)
+
+Beyond the general setting described above, we may also consider several more specific settings in which either the information $N$ or the recovery method $\varphi$ is restricted to be linear. Some of these settings are closely related to classical approximation theory, as summarized in the table below.
+
+| | Linear recovery | Arbitrary recovery |
+|---|---|---|
+| Linear information <br>(point evaluation) | Approximation number/ Linear width  | Gelfand width <br>(Sampling number) |
+| Arbitrary information | Kolmogorov width | Manifold width |
+
+
+We observed that the optimal recovery framework has a closed relation to Learning Theory (kernel method and Gaussian process regression), Numerical Analysis (Quadrature Rule), Inverse Problem, and Estimation Theory. It has been used to explain many practical problems, but the development of optimal recovery slowed down due to the lack of computational advantages.
+
+**The goal of my research is to make optimal recovery more computational-embracing.** Some recent papers with reproducible files can be found [here](https://github.com/liaochunyang/Optimal_Recovery). 
+
+![Worst-case error of regularized recovery](/images/OR_parm.png)
+*With the right parameter, regularization attains the smallest worst-case error of any recovery method. See [Foucart and Liao, 2023](https://arxiv.org/abs/2111.02601).*
+
+
 
