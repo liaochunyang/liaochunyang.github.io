@@ -6,8 +6,11 @@ author_profile: true
 ---
 
 
-### Current Teaching (Fall 2026)
-* MATH 53603, Scientific Computation and Numerical Methods
+### Current Teaching at Uark(Spring 2027)
+* MATH 43403, Scientific Computing
+
+### Previous Teaching at Uark
+* MATH 53603, Scientific Computation and Numerical Methods (Fall 2026)
 
 ### Previous Teaching at UCLA
 
