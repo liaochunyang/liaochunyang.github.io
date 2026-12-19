@@ -49,6 +49,7 @@ My research focuses on developing the theoretical foundations of operator learni
 *Cauchy random features predict solutions of the Navier–Stokes and Helmholtz equations for unseen inputs. See [Liao, Needell, and Schaeffer, 2025](https://arxiv.org/abs/2503.00300).*
 
 
+<hr style="margin: 3em 0; border: 0; border-top: 2px solid #c3ccd0;">
 
 # Optimal Recovery
 
