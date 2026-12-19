@@ -5,7 +5,13 @@ permalink: /research/
 author_profile: true
 ---
 
-My research interests are Approximation Theory, Scientific Machine Learning, and Mathematical Data Science. In particular, I am working on the following problems：
+My research interests lie in approximation theory, scientific machine learning, and mathematical data science. My research is driven by a fundamental question: What can we learn and compute from limited information, and how can we do so accurately, efficiently, and reliably?
+
+I develop mathematical theories to characterize the fundamental limits of learning and computation, and design scalable algorithms that exploit data, physical laws, and intrinsic mathematical structures. My long-term goal is to establish a rigorous mathematical foundation for scientific machine learning, where computational methods come with provable accuracy, well-understood limitations, and computable certificates of reliability.
+
+![Research Framework](/images/research_framework.png)
+
+
 
 ## Optimal Recovery
 
