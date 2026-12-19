@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 
-### Current Teaching at Uark(Spring 2027)
+### Current Teaching at Uark (Spring 2027)
 * MATH 43403, Scientific Computing
 
 ### Previous Teaching at Uark
