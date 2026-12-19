@@ -17,6 +17,9 @@ I develop mathematical theories to characterize the fundamental limits of learni
 
 Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered.
 
+
+![Optimal Recovery](/images/OR.png)
+
 $$
 \text{Function Space } F \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \text{Target Space } Z
 $$
@@ -31,8 +34,8 @@ Beyond the general setting described above, we may also consider several more sp
 
 | | Linear recovery | Arbitrary recovery |
 |---|---|---|
-| Linear information <br>(point evaluation) | Approximation number  | Gelfand width <br>(Sampling number) |
-| Arbitrary information | Linear width | Manifold width |
+| Linear information <br>(point evaluation) | Approximation number/ Linear width  | Gelfand width <br>(Sampling number) |
+| Arbitrary information | Kolmogorov width | Manifold width |
 
 
 We observed that the optimal recovery framework has a closed relation to Learning Theory (kernel method and Gaussian process regression), Numerical Analysis (Quadrature Rule), Inverse Problem, and Estimation Theory. It has been used to explain many practical problems, but the development of optimal recovery slowed down due to the lack of computational advantages.
