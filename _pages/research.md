@@ -16,6 +16,7 @@ I develop mathematical theories to characterize the fundamental limits of learni
 ## Optimal Recovery
 
 Optimal Recovery (OR), which is a subfield of Approximation Theory, can be viewed as a non-statistical learning framework. The main task is to approximate an unknown function from observations and an explicit model assumption on the function to be recovered. 
+
 $$
 \underbrace{F}_{Function Space } \overset{N}{\longrightarrow} \mathbb{R}^n \overset{\varphi}{\longrightarrow} \underbrace{Z}_{Target Space}, \qquad \inf_{\varphi} \sup_{f\in \mathcal{K}} \| Q(f) - \varphi(N(f)) \|_Z
 $$
